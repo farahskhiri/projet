@@ -26,10 +26,21 @@ Professional text analysis tool that examines any document and provides comprehe
 /
 ├── main.py              # Flask application with TextAnalyzer class
 ├── templates/
-│   └── index.html       # Web interface
+│   └── index.html       # HTML template (structure)
+├── static/
+│   ├── css/
+│   │   └── style.css    # CSS styles (presentation)
+│   └── js/
+│       └── app.js       # JavaScript logic (behavior)
 ├── pyproject.toml       # Python dependencies
 └── replit.md            # This documentation
 ```
+
+## Frontend Architecture
+The frontend follows separation of concerns:
+- **HTML** (`templates/index.html`): Page structure and content
+- **CSS** (`static/css/style.css`): Visual styling and animations
+- **JavaScript** (`static/js/app.js`): User interactions and API calls
 
 ## Running the Application
 The application runs on port 5000 with the command:
